@@ -56,7 +56,7 @@
  
 * [ 4.3 Dynamically render a value with a Helm conditional statement ](./LESSON_4/4.3_Dynamically_render_a_value_with_a_Helm_conditional_statement/4.3_Dynamically_render_a_value_with_a_Helm_conditional_statement.md)
  
-* [ 4.4 Challenge: Dynamically generate multiple versions of a ConfigMap ](./LESSON_4/4.4_Challenge:_Dynamically_generate_multiple_versions_of_a_ConfigMap/4.4_Challenge:_Dynamically_generate_multiple_versions_of_a_ConfigMap.md)
+* [ 4.4 Challenge: Dynamically generate multiple versions of a ConfigMap ](./LESSON_4/4.4_Challenge_Dynamically_generate_multiple_versions_of_a_ConfigMap/4.4_Challenge_Dynamically_generate_multiple_versions_of_a_ConfigMap.md)
  
 * [ 4.5 Solution: Dynamically generate multiple versions of a ConfigMap ](./LESSON_4/4.5_Solution_Dynamically_generate_multiple_versions_of_a_ConfigMap/4.5_Solution_Dynamically_generate_multiple_versions_of_a_ConfigMap.md)
  
