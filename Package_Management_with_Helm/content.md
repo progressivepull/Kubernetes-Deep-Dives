@@ -28,7 +28,7 @@
  
 * [ 2.4 Upgrade your Helm chart ](./LESSON_2/2.4_Upgrade_your_Helm_chart/2.4_Upgrade_your_Helm_chart.md)
  
-* [ 2.5 Challenge: Install the kube-prometheus-stack Helm chart ](./LESSON_2/2.5_Challenge:_Install_the_kube-prometheus-stack_Helm_chart/2.5_Challenge:_Install_the_kube-prometheus-stack_Helm_chart.md)
+* [ 2.5 Challenge: Install the kube-prometheus-stack Helm chart ](./LESSON_2/2.5_Challenge_Install_the_kube-prometheus-stack_Helm_chart/2.5_Challenge_Install_the_kube-prometheus-stack_Helm_chart.md)
  
 * [ 2.6 Solution: Install the kube-prometheus-stack Helm chart ](./LESSON_2/2.6_Solution:_Install_the_kube-prometheus-stack_Helm_chart/2.6_Solution:_Install_the_kube-prometheus-stack_Helm_chart.md)
  
